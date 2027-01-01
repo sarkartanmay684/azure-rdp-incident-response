@@ -1,0 +1,13 @@
+NameOrBucket,DistinctNames,Failures
+administrator,1,12534
+admin,1,5777
+adminuser,1,3048
+azureadmin,1,2341
+user,1,1074
+azureuser,1,991
+hp,1,717
+pc,1,708
+student,1,349
+cloudbase-admin,1,322
+Other names withheld,674,7847
+Name unavailable,0,4

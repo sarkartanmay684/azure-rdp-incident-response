@@ -1,0 +1,41 @@
+Timestamp UTC,Host,Event ID,Actor,Target/member,Group,Action,Classification,Explanation
+2026-09-10T16:00:36.1882636Z,DC,4720,Withheld,Withheld,,Created,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3464292Z,DC,4732,Withheld,Withheld,Administrators,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3484029Z,DC,4732,Withheld,Withheld,Users,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3504331Z,DC,4732,Withheld,Withheld,Guests,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3527748Z,DC,4728,Withheld,Withheld,Domain Admins,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3550542Z,DC,4756,Withheld,Withheld,Schema Admins,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3587479Z,DC,4756,Withheld,Withheld,Enterprise Admins,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3612192Z,DC,4728,Withheld,Withheld,Group Policy Creator Owners,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3633003Z,DC,4732,Withheld,Withheld,Pre-Windows 2000 Compatible Access,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3686641Z,DC,4732,Withheld,Withheld,Windows Authorization Access Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3975300Z,DC,4728,Withheld,Withheld,None,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.3976717Z,DC,4720,Withheld,Withheld,,Created,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4280413Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4302041Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4321757Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4340549Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4360425Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-10T16:00:36.4616176Z,DC,4732,Withheld,Withheld,Denied RODC Password Replication Group,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T21:19:46.0272782Z,Client,4732,Withheld,Withheld,Administrators,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T21:19:46.0394203Z,Client,4732,Withheld,Withheld,Users,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T22:00:35.6396765Z,DC,4720,Withheld,Test-A,,Created,Authorized test,Confirmed lab account test.
+2026-09-11T22:01:08.2563852Z,DC,4720,Withheld,Test-C,,Created,Authorized test,Confirmed lab account test.
+2026-09-11T22:01:37.9810026Z,DC,4720,Withheld,Test-B,,Created,Authorized test,Confirmed lab account test.
+2026-09-11T22:03:07.8630360Z,DC,4732,Withheld,Test-A,Users,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T22:03:18.8778028Z,DC,4732,Withheld,Test-C,Users,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T22:03:36.2621471Z,DC,4732,Withheld,Test-B,Users,Added,Unknown,Purpose not independently confirmed.
+2026-09-11T22:11:17.7198463Z,Client,4732,Withheld,Withheld,Remote Desktop Users,Added,Unknown,Access group change. No session or authorization inferred.
+2026-09-11T22:21:27.9419793Z,DC,4726,Withheld,Test-C,,Deleted,Authorized test,Confirmed lab account test.
+2026-09-11T22:24:24.9517517Z,DC,4732,Withheld,Test-B,Administrators,Added,Authorized test,Confirmed temporary administrator membership test.
+2026-09-11T22:24:54.2353559Z,DC,4733,Withheld,Test-B,Administrators,Removed,Authorized test,Confirmed temporary administrator membership test.
+2026-09-13T08:04:02.5468023Z,DC,4728,Withheld,Test-A,Lab group 1,Added,Authorized test,Confirmed test group membership change.
+2026-09-13T08:05:35.9636154Z,DC,4728,Withheld,Test-B,Lab group 2,Added,Authorized test,Confirmed test group membership change.
+2026-09-13T08:07:31.6511686Z,DC,4729,Withheld,Test-A,Lab group 1,Removed,Authorized test,Confirmed test group membership change.
+2026-09-13T08:08:53.3805399Z,DC,4729,Withheld,Test-B,Lab group 2,Removed,Authorized test,Confirmed test group membership change.
+2026-09-13T08:18:08.9912054Z,DC,4728,Withheld,Test-B,Lab group 2,Added,Authorized test,Confirmed test group membership change.
+2026-09-13T08:18:20.9363841Z,DC,4729,Withheld,Test-B,Lab group 2,Removed,Authorized test,Confirmed test group membership change.
+2026-09-13T08:19:33.7608944Z,DC,4728,Withheld,Test-B,Lab group 2,Added,Authorized test,Confirmed test group membership change.
+2026-09-13T08:19:48.6482465Z,DC,4729,Withheld,Test-B,Lab group 2,Removed,Authorized test,Confirmed test group membership change.
+2026-09-13T08:24:09.4359390Z,DC,4756,Withheld,Test-B,Lab group 3,Added,Unknown,Distinct group. Not covered by the confirmed tests.
+2026-09-13T08:24:23.0203819Z,DC,4757,Withheld,Test-B,Lab group 3,Removed,Unknown,Distinct group. Not covered by the confirmed tests.
