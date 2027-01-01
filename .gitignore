@@ -1,0 +1,32 @@
+# Public case study: track only the reviewed files below.
+# A browser upload can bypass this list. Inspect every file before committing.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/report/
+!/report/azure-rdp-case-study.pdf
+!/report/executive-summary.md
+!/report/technical-timeline.md
+!/report/iocs.md
+!/playbooks/
+!/playbooks/rdp-brute-force.md
+!/evidence/
+!/evidence/hashes.txt
+!/scripts/
+!/scripts/verify-summary.py
+!/scripts/rdp-correlation-analysis.py
+!/scripts/build-account-group-changes.py
+!/scripts/build-rdp-charts.py
+!/analysis/
+!/analysis/account-group-changes.csv
+!/analysis/access-review.csv
+!/analysis/failures-per-hour.csv
+!/analysis/failure-only-sources.csv
+!/analysis/failures-by-username.csv
+!/analysis/cadence-bins.csv
+!/analysis/charts/
+!/analysis/charts/failures-per-hour.png
+!/analysis/charts/top-source-ips.png
+!/analysis/charts/top-attempted-usernames.png
+!/analysis/charts/cadence-51.89.111.170.png
