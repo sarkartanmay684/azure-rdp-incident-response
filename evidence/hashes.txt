@@ -1,0 +1,30 @@
+Selected case evidence | SHA-256
+================================
+Source: per-host capture manifests, later working manifest and the DC
+image comparison. Aliases replace private paths. These are recorded
+digests for private inputs, not checksums of the public CSVs or PNGs.
+
+Client Security EVTX | per-host and later records agree
+C11C277E1069FBA433A9E36A20F4E7D3483E31ED2CD7CD770A1182E01AACCEAB
+
+Client memory | per-host and later records agree
+B02CD88F9A6FF56F64064AD4C41445FB21056BB75FDC82FA4543C1BC5A8B5D36
+
+DC Security EVTX | earlier record, excluded from the combined count
+8ED0AE0446DEFBCE049D380C6CC2BCF4D6F4F433DBBBA255786B1133CA43F497
+
+DC Security EVTX | later record, analysis version
+C33A47F2E8F84116D9D5AEAE6BE30B1AA29A949111D4FC1334E4338B1DF7A177
+
+DC memory A | acquisition digest, backup verified | 7,516,192,768 bytes
+649004E51BDDBE0E85292A5DC23B68658F3704B50987D0A317EE12923A69724B
+
+DC memory B | working baseline only | 19,692,257,280 bytes
+8A168D04C9480489C7200BD0A63FC7B8751F8E8A1BF50D231ABD442103519F9D
+
+The two Security exports for the DC are distinct. Do not add the earlier
+export to the later one. The two memory files differ in size and digest.
+Only A matched the acquisition reference in the recorded PowerShell test.
+B is not an acquisition-verified copy of A. The cause of the difference
+and the image used for the earlier DC Volatility run were not established.
+These references do not certify a complete chain of custody.
